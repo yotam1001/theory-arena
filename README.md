@@ -1,5 +1,7 @@
 # Theory Arena
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/yotam1001)
+
 A Next.js prototype for a game-theory bot competition platform.
 
 Players write bots that implement both sides of an asymmetric ultimatum game:
